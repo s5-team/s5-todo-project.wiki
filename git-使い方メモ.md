@@ -3,7 +3,7 @@ git 使い方メモ
 起動したら、cd ~(ホームディレクトリ)に移動  
 cd s5-todo-project
 
-ブランチの移動（触りたい場所へ） 
+ブランチの移動（触りたい場所へ） <br>
 git checkout "branch_name"
 
 まずはリモートレポジトリ内のファイルをローカルにpull！！
